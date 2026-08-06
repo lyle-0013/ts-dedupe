@@ -2,9 +2,9 @@
 
 Remove duplicates from a list while keeping first-seen order — dependency-free.
 
-No dependencies, no service to run — just the standard library.
+TypeScript Dedupe uses only the typescript standard library; there is no service or dependency to install.
 
 ```
 dedupe.ts
 ```
-See the test next to the source for usage.
+Run the TypeScript Dedupe test next to the implementation for concrete examples.
