@@ -1,10 +1,10 @@
 # Order-preserving dedupe
 
-Remove duplicates from a list while keeping first-seen order — dependency-free.
+Strip duplicates from an array. Keep the original order. Zero dependencies.
 
-TypeScript Dedupe uses only the typescript standard library; there is no service or dependency to install.
+I wrote this using just the TypeScript standard library. No extra packages to install. No external services to pay for. It handles the boring utility code so you can get back to shipping features and making money.
 
 ```
 dedupe.ts
 ```
-Run the TypeScript Dedupe test next to the implementation for concrete examples.
+Check the test file next to the main implementation. It shows exactly how to use it in practice.
